@@ -1,0 +1,377 @@
+/* ===== RESET ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #f4f6f9;
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 15px;
+}
+
+/* ===== HEADER ===== */
+.top-bar {
+    background: #0d6efd;
+    color: #fff;
+    padding: 15px;
+    text-align: center;
+}
+
+.top-bar .logo {
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #fff;
+}
+
+/* ===== SEARCH ===== */
+.search-box {
+    display: flex;
+    gap: 8px;
+    margin: 15px 0;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+.search-box button {
+    padding: 10px 16px;
+    border-radius: 6px;
+    border: none;
+    background: #ffc107;
+    cursor: pointer;
+}
+
+/* ===== HERO ===== */
+.hero {
+    background: #e9f2ff;
+    padding: 25px;
+    text-align: center;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    margin: 0;
+    color: #0d6efd;
+}
+
+/* ===== MAIN GRID ===== */
+.main-grid {
+    display: flex;
+    gap: 20px;
+}
+
+/* ===== JOB CARD ===== */
+.job-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.job-header h2 {
+    margin: 0;
+    color: #0d6efd;
+}
+
+.organization {
+    color: #555;
+}
+
+/* ===== META ===== */
+.job-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+/* ===== TABLE ===== */
+.job-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.job-table th,
+.job-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    font-size: 14px;
+}
+
+.job-table th {
+    background: #f1f1f1;
+}
+
+/* ===== SECTION ===== */
+.section {
+    margin-top: 20px;
+}
+
+.section h3 {
+    color: #0d6efd;
+}
+
+/* ===== BUTTON ===== */
+.apply-btn {
+    display: inline-block;
+    background: #198754;
+    color: #fff;
+    padding: 12px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* ===== SIDEBAR ===== */
+aside {
+    width: 300px;
+}
+
+.widget {
+    background: #fff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* ===== FOOTER ===== */
+.site-footer {
+    background: #222;
+    color: #aaa;
+    text-align: center;
+    padding: 20px;
+}
+
+/* =========================
+   RESPONSIVE BREAKPOINTS
+========================= */
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .main-grid {
+        flex-direction: column;
+    }
+
+    aside {
+        width: 100%;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    .search-box {
+        flex-direction: column;
+    }
+
+    .job-meta {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .job-header h2 {
+        font-size: 18px;
+    }
+
+    .apply-btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .job-table th,
+    .job-table td {
+        font-size: 13px;
+        padding: 8px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+
+    .hero h1 {
+        font-size: 18px;
+    }
+
+    .top-bar .logo {
+        font-size: 20px;
+    }
+
+    .job-card {
+        padding: 15px;
+    }
+}
+/* =========================
+   SIDEBAR
+========================= */
+aside {
+    width: 320px;
+    flex-shrink: 0;
+}
+
+@media (max-width: 1024px) {
+    aside {
+        width: 100%;
+    }
+}
+
+/* =========================
+   COMMON WIDGET
+========================= */
+.widget {
+    background: #ffffff;
+    padding: 18px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* Widget Heading */
+.widget h3 {
+    margin: 0 0 15px;
+    font-size: 18px;
+    color: #0d6efd;
+    border-bottom: 2px solid #e9f2ff;
+    padding-bottom: 6px;
+}
+
+/* =========================
+   GET JOB ALERTS WIDGET
+========================= */
+.widget input {
+    width: 100%;
+    padding: 11px 12px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.widget input:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 2px rgba(13,110,253,0.15);
+}
+
+/* Subscribe Button */
+.widget button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background: linear-gradient(135deg, #0d6efd, #084298);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.widget button:hover {
+    background: linear-gradient(135deg, #084298, #0d6efd);
+}
+
+/* =========================
+   ADVERTISEMENT BOX
+========================= */
+.ad-box {
+    text-align: center;
+    font-size: 14px;
+    color: #777;
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px dashed #ddd;
+    background: #fafafa;
+}
+
+/* =========================
+   MOBILE OPTIMIZATION
+========================= */
+@media (max-width: 768px) {
+
+    .widget {
+        padding: 15px;
+    }
+
+    .widget h3 {
+        font-size: 16px;
+    }
+
+    .widget input {
+        font-size: 14px;
+    }
+
+    .widget button {
+        font-size: 14px;
+        padding: 10px;
+    }
+}
+/* =========================
+   SAME LAYOUT FOR BOTH URLS
+========================= */
+
+/* Main layout same rahe */
+.main-grid {
+    display: flex;
+    gap: 20px;
+}
+
+/* Content area */
+.main-grid > section {
+    flex: 1;
+}
+
+/* Sidebar */
+aside {
+    width: 320px;
+}
+
+/* Job card common */
+.job-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+/* DETAIL PAGE */
+.view-detail .job-card {
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* LIST PAGE */
+.view-list .job-card {
+    width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .main-grid {
+        flex-direction: column;
+    }
+    aside {
+        width: 100%;
+    }
+    .view-detail .job-card {
+        max-width: 100%;
+    }
+}

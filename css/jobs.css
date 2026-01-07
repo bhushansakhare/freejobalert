@@ -1,0 +1,307 @@
+
+body{margin:0;font-family:Segoe UI;background:#f4f6f9}
+.container{max-width:1200px;margin:auto;padding:0 15px}
+
+/* HEADER */
+.top-bar{background:#0d6efd;color:#fff;padding:8px 0}
+.flex-between{display:flex;justify-content:space-between;align-items:center}
+.logo{color:#fff;font-weight:700;font-size:20px;text-decoration:none}
+
+/* SEARCH */
+.search-box{display:flex;gap:10px;margin:15px 0}
+.search-box input{flex:1;padding:10px;border:1px solid #ccc;border-radius:4px}
+.search-box button{padding:10px 18px;background:#198754;color:#fff;border:0;border-radius:4px}
+
+/* MARQUEE NAV */
+.nav-marquee{overflow:hidden;border-top:1px solid #ddd;border-bottom:1px solid #ddd;background:#fff}
+.main-nav{display:flex;gap:10px;padding:10px;width:max-content}
+.nav-item{
+display:flex;align-items:center;gap:6px;
+padding:7px 14px;border-radius:20px;
+background:#f8f9fa;border:1px solid #dee2e6;
+font-size:14px;color:#333;text-decoration:none;white-space:nowrap}
+.nav-item i{color:#0d6efd}
+.nav-item.state{background:#fff3cd;border-color:#ffe69c}
+.nav-item:hover{background:#0d6efd;color:#fff}
+.nav-item:hover i{color:#fff}
+
+/* HERO */
+.hero{background:#0d6efd;color:#fff;text-align:center;padding:40px 15px}
+.hero h1{margin:0;font-size:28px}
+
+/* GRID */
+.main-grid{display:grid;grid-template-columns:2fr 1fr;gap:25px;margin:30px auto}
+@media(max-width:900px){.main-grid{grid-template-columns:1fr}}
+
+/* JOB CARD */
+.job-card{background:#fff;padding:15px;border-radius:8px;margin-bottom:15px}
+.job-card h3{margin:0 0 5px}
+.job-meta{display:flex;justify-content:space-between;align-items:center;font-size:14px}
+.btn{background:#198754;color:#fff;padding:6px 12px;border-radius:4px;text-decoration:none}
+
+/* SIDEBAR */
+.widget{
+    background:#fff;
+    padding:15px;
+    border-radius:8px;
+    margin-bottom:15px;
+}
+
+.widget input{
+    width:100%;
+    padding:8px;
+    margin-bottom:8px;
+    box-sizing: border-box; /* padding ke saath width sahi rahe */
+}
+
+.widget button{
+    width:100%;
+    padding:10px;
+    background:#0d6efd;
+    color:#fff;
+    border:0;
+    border-radius:4px;
+    cursor:pointer;
+}
+
+.ad-box{
+    text-align:center;
+    color:#999;
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+/* ===== RESPONSIVE FIX FOR MOBILE ===== */
+@media (max-width: 768px){
+    aside{
+        width:100%;       /* sidebar full width on mobile */
+        margin-top:20px;  /* thoda space upar se */
+    }
+    .widget{
+        width:90%;        /* thoda gap sides se */
+        margin:10px auto; /* center align */
+    }
+    .ad-box{
+        width:90%;
+        margin:10px auto;
+    }
+}
+
+/* FOOTER */
+.site-footer{background:#222;color:#aaa;text-align:center;padding:20px}
+.footer-links a{color:#ccc;margin:0 8px;text-decoration:none}
+/******************************
+ RESPONSIVE FIX – ALL DEVICES
+******************************/
+
+/* ===== VERY SMALL DEVICES (320px – 480px) ===== */
+@media (max-width: 480px){
+
+    body{font-size:14px}
+
+    .container{
+        padding:0 10px;
+    }
+
+    /* Header */
+    .top-bar .flex-between{
+        flex-direction:column;
+        gap:6px;
+        text-align:center;
+    }
+
+    .logo{
+        font-size:20px;
+    }
+
+   @media (max-width: 480px){
+    .search-box{
+        flex-direction: column;
+    }
+
+    .search-box input,
+    .search-box button{
+        width:90%;
+        margin:0 auto; /* center align karne ke liye */
+    }
+}
+
+    /* Nav scroll */
+    .main-nav{
+    display:flex;
+    gap:8px;
+    padding:10px 0;
+    overflow-x:auto;
+    scrollbar-width:none;
+}
+
+.main-nav::-webkit-scrollbar{
+    display:none;
+}
+
+.nav-item{
+    display:flex;
+    align-items:center;
+    gap:6px;
+    padding:7px 12px;
+    background:#f8f9fa;
+    border-radius:20px;
+    font-size:14px;
+    white-space:nowrap;
+    text-decoration:none;
+    color:#333;
+    transition:0.25s ease;
+    border:1px solid #e2e6ea;
+}
+
+.nav-item i{
+    color:#0d6efd;
+    font-size:14px;
+}
+
+.nav-item:hover{
+    background:#0d6efd;
+    color:#fff;
+}
+
+.nav-item:hover i{
+    color:#fff;
+}
+
+/* State badge style */
+.nav-item.state{
+    background:#fff3cd;
+    border-color:#ffe69c;
+}
+
+.nav-item.state i{
+    color:#d39e00;
+}
+
+/* Mobile font */
+@media(max-width:768px){
+    .nav-item{
+        font-size:13px;
+        padding:6px 10px;
+    }
+}
+
+    /* Hero */
+    .hero{
+        padding:35px 12px;
+    }
+    .hero h1{
+        font-size:1.6rem;
+    }
+
+    /* Layout */
+    .main-grid{
+        grid-template-columns:1fr;
+        gap:20px;
+    }
+
+    /* Job Card */
+    .job-card{
+        padding:15px;
+    }
+    .job-meta{
+        flex-direction:column;
+        align-items:flex-start;
+        gap:10px;
+    }
+
+    /* Sidebar */
+    .sidebar{
+        order:2;
+    }
+}
+
+/* ===== SMALL DEVICES (481px – 768px) ===== */
+@media (min-width:481px) and (max-width:768px){
+
+    .container{
+        padding:0 14px;
+    }
+
+    .hero h1{
+        font-size:1.9rem;
+    }
+
+    .main-grid{
+        grid-template-columns:1fr;
+        gap:25px;
+    }
+
+    .job-meta{
+        gap:10px;
+    }
+
+    .main-nav a{
+        font-size:14px;
+        padding:7px 10px;
+    }
+}
+
+/* ===== TABLETS / SMALL LAPTOPS (769px – 1024px) ===== */
+@media (min-width:769px) and (max-width:1024px){
+
+    .container{
+        max-width:960px;
+    }
+
+    .main-grid{
+        grid-template-columns:1.6fr 1fr;
+        gap:25px;
+    }
+
+    .hero h1{
+        font-size:2.1rem;
+    }
+}
+
+/* ===== LARGE SCREENS (1025px – 1440px) ===== */
+@media (min-width:1025px){
+
+    .container{
+        max-width:1200px;
+    }
+
+    .hero h1{
+        font-size:2.5rem;
+    }
+}
+
+/* ===== EXTRA LARGE SCREENS (4K SUPPORT) ===== */
+@media (min-width:1600px){
+
+    body{
+        font-size:17px;
+    }
+
+    .container{
+        max-width:1400px;
+    }
+
+    .hero{
+        padding:80px 20px;
+    }
+}
+.main-nav a{
+    display:flex;
+    align-items:center;
+    gap:6px;
+    white-space:nowrap;
+}
+
+.main-nav i{
+    font-size:14px;
+    color:#0d6efd;
+}
+
+/* Mobile thoda compact */
+@media(max-width:600px){
+    .main-nav i{
+        font-size:13px;
+    }
+}
